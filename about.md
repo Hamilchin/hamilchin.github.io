@@ -13,7 +13,7 @@
 
 Hello! I'm Alexander. I'm currently working as an engineer at xAI where I post-train models that can play video games and operate robots in real time.
 
-I'm broadly interested in reinforcement learning, the philosophy of mind, and technical AI alignment, but you can just as often find me buried in a book about poetry, crow behavior, philosophy of physics, complexity theory, or zen buddhism.
+I'm broadly interested in reinforcement learning, but you can just as often find me buried in a book about poetry, crow behavior, philosophy of physics, or complexity theory.
 
 In my free time, I [read](https://hamilchin.github.io/theviewfromafar/links/Bookshelf.html), [write](https://hamilchin.github.io/theviewfromafar/), and listen to [music](https://open.spotify.com/user/0katx9se0pyjjoirt3qbyrm09?si=b2ac5c05743e4ea5). Feel free to reach out via email for any reason if you want to chat!
 
@@ -23,17 +23,16 @@ Currently, I'm:
 - Working at xAI training real-time action models
 
 In the future, I'd like to:
-- Write a book about the philosophy of mind
+- Write a book on philosophy of mind
 - Get much better at DJing
 - Fix my sleep schedule
 
 In the past, I've:
 - Dropped out of high school, then university
-- Done research on model-based reinforcement learning
-- Taught 3 great classes at UW: CSE 122 and 143, and CSE 490: *Big Ideas in AI*
+- TA'd 3 classes at UW: CSE 122 and 143, and CSE 490: *Big Ideas in AI*
 - Led UW's architecture appreciation club
 - Spent a summer trying to figure out the 'hard problem' of consciousness
-- Worked on edtech at Synthesis and research w/ Microsoft on CUA benchmarks
+- Worked on edtech and CUA benchmarks
 
 - [Email](mailto:chinalexan@gmail.com)
 - [Github](https://github.com/hamilchin)
